@@ -1,6 +1,6 @@
 # KALI TOOLS v2
 
-![KALI TOOLS v1 terminal menu](Screenshot_20261214_003759_Termux.jpg)
+![KALI TOOLS v1 terminal menu](Screenshot_20261214_112508_Termux.jpg)
 
 An upgraded multi-functional Kali Linux toolkit for authorized lab reconnaissance, web/OSINT auditing, Tor routing, and local host firewall protection.
 
